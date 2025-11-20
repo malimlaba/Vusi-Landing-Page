@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nomvuselelo Myende | Professional MC & Event Host</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <custom-navbar></custom-navbar> 
+    
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title font-serif">Nomvuselelo Myende</h1>
+            <p class="hero-subtitle">MC • Event Host • Corporate Presenter</p>
+            <a href="#contact" class="cta-button">Book Me</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <div class="about-image">
+                <img src="images/IMG-20251120-WA0004.jpg" alt="Nomvuselelo Myende">
+            </div>
+            <div class="about-content">
+                <h2 class="section-title font-serif">About Me</h2>
+                <p class="about-text">
+                    With over a decade of experience commanding stages across the globe, I bring energy, professionalism, and charisma to every event. From intimate corporate gatherings to grand galas with thousands, I craft unforgettable experiences through masterful hosting.
+                </p>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i data-feather="mic"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h3>Industry Events Hosted</h3>
+                            <p>From conferences to award shows</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i data-feather="award"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h3>Industry Recognized</h3>
+                            <p>Trusted MC and presenter</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="services-container">
+            <h2 class="services-title font-serif">My Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-feather="mic"></i>
+                    </div>
+                    <h3 class="service-title">Master of Ceremonies</h3>
+                    <p class="service-description">Elevate your event with seamless transitions, engaging audience interaction, and professional stage presence.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-feather="users"></i>
+                    </div>
+                    <h3 class="service-title">Corporate Events</h3>
+                    <p class="service-description">Professional hosting for conferences, product launches, and corporate galas with the perfect tone.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i data-feather="star"></i>
+                    </div>
+                    <h3 class="service-title">Brand Activations</h3>
+                    <p class="service-description">Bring your brand to life with charismatic hosting that connects with your target audience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Section -->
+    <section class="social-section">
+        <div class="social-container">
+            <h2 class="social-title font-serif">Connect With Me</h2>
+            <div class="social-links">
+                <a href="#" class="social-link">
+                    <i data-feather="instagram"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i data-feather="twitter"></i>
+                </a>
+                <a href="https://za.linkedin.com/in/nomvuselelo-myende-7285b216b" class="social-link">
+                    <i data-feather="linkedin"></i>
+                </a>
+                <a href="#" class="social-link">
+                    <i data-feather="youtube"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2 class="contact-title font-serif">Get In Touch</h2>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Booking Information</h3>
+                <p class="contact-description">Ready to elevate your event? Fill out the form or contact me directly to discuss your requirements.</p>
+                <div class="contact-details">
+                    <div class="contact-detail">
+                        <i data-feather="mail"></i>
+                        <span>nomvuseleloshm@gmail.com</span>
+                    </div>
+                    <div class="contact-detail">
+                        <i data-feather="phone"></i>
+                        <span>(+27) 66 004 7071</span>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name" class="form-label">Your Name</label>
+                    <input type="text" id="name" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label for="email" class="form-label">Email Address</label>
+                    <input type="email" id="email" class="form-input" required>
+                </div>
+                <div class="form-group">
+                    <label for="message" class="form-label">Event Details</label>
+                    <textarea id="message" rows="4" class="form-textarea" required></textarea>
+                </div>
+                <button type="submit" class="submit-button">Send Inquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
